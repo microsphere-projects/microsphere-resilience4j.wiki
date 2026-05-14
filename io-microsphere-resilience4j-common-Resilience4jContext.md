@@ -73,6 +73,12 @@ import io.microsphere.resilience4j.common.Resilience4jContext;
 | `getAttribute` | Get the attribute value by name. |
 | `removeAttribute` | Remove the attribute by name. |
 | `removeAttributes` | Remove all attributes. |
+| `setContext` | Get the attributes. |
+| `getContext` | Get the current `Resilience4jContext` |
+| `setContext` | Set the current `Resilience4jContext` |
+| `removeContext` | Remove and return the current `Resilience4jContext` |
+| `doInContext` | Do something in the current `Resilience4jContext` |
+| `doInContext` | Do something in the current `Resilience4jContext` |
 
 ### Method Details
 
@@ -97,6 +103,30 @@ public E getEntry()
 ```
 
 Get the Resilience4j's entry, e.g., `CircuitBreaker`
+
+#### `removeContext`
+
+```java
+public static Resilience4jContext removeContext()
+```
+
+Remove and return the current `Resilience4jContext`
+
+#### `doInContext`
+
+```java
+public static void doInContext(@Nonnull Consumer<Resilience4jContext> contextConsumer)
+```
+
+Do something in the current `Resilience4jContext`
+
+#### `doInContext`
+
+```java
+public static void doInContext(@Nonnull Consumer<Resilience4jContext> contextConsumer, boolean forRemoval)
+```
+
+Do something in the current `Resilience4jContext`
 
 ## See Also
 
