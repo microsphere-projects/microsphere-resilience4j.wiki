@@ -73,7 +73,7 @@ import io.microsphere.resilience4j.common.Resilience4jContext;
 | `getAttribute` | Get the attribute value by name. |
 | `removeAttribute` | Remove the attribute by name. |
 | `removeAttributes` | Remove all attributes. |
-| `setContext` | Get the attributes. |
+| `withinContext` | Get the attributes. |
 | `getContext` | Get the current `Resilience4jContext` |
 | `setContext` | Set the current `Resilience4jContext` |
 | `removeContext` | Remove and return the current `Resilience4jContext` |
