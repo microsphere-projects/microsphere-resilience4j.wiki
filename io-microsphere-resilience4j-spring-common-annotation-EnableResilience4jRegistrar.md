@@ -6,7 +6,7 @@
 
 ## Overview
 
-The abstract `ImportBeanDefinitionRegistrar` class to `EnableResilience4jExtension enable
+The abstract `ImportBeanDefinitionRegistrar` class to `EnableResilience4j enable
 Resilience4j's features extension`
 
 ### Declaration
@@ -64,7 +64,7 @@ import io.microsphere.resilience4j.spring.common.annotation.EnableResilience4jRe
 
 ## See Also
 
-- `EnableResilience4jExtension`
+- `EnableResilience4j`
 - `EnableCircuitBreaker`
 
 ---

@@ -1,17 +1,17 @@
-# EnableResilience4jExtension
+# EnableResilience4j
 
 **Type:** `Annotation` | **Module:** `microsphere-resilience4j-spring` | **Package:** `io.microsphere.resilience4j.spring.common.annotation` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-resilience4j-spring/src/main/java/io/microsphere/resilience4j/spring/common/annotation/EnableResilience4jExtension.java`](https://github.com/microsphere-projects/microsphere-resilience4j/blob/main/microsphere-resilience4j-spring/src/main/java/io/microsphere/resilience4j/spring/common/annotation/EnableResilience4jExtension.java)
+> **Source:** [`microsphere-resilience4j-spring/src/main/java/io/microsphere/resilience4j/spring/common/annotation/EnableResilience4j.java`](https://github.com/microsphere-projects/microsphere-resilience4j/blob/main/microsphere-resilience4j-spring/src/main/java/io/microsphere/resilience4j/spring/common/annotation/EnableResilience4j.java)
 
 ## Overview
 
-`EnableResilience4jExtension @Enable Resilience4j Extension` annotation
+`EnableResilience4j @Enable Resilience4j Extension` annotation
 
 ### Declaration
 
 ```java
-public @interface EnableResilience4jExtension
+public @interface EnableResilience4j
 ```
 
 **Author:** Mercy
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.resilience4j.spring.common.annotation.EnableResilience4jExtension;
+import io.microsphere.resilience4j.spring.common.annotation.EnableResilience4j;
 ```
 
 ## See Also

@@ -31,7 +31,7 @@
 - [EnableCircuitBreakerRegistrar](io-microsphere-resilience4j-spring-circuitbreaker-annotation-EnableCircuitBreakerRegistrar)
 - [EnableRateLimiter](io-microsphere-resilience4j-spring-ratelimiter-annotation-EnableRateLimiter)
 - [EnableRateLimiterRegistrar](io-microsphere-resilience4j-spring-ratelimiter-annotation-EnableRateLimiterRegistrar)
-- [EnableResilience4jExtension](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4jExtension)
+- [EnableResilience4j](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4j)
 - [EnableResilience4jRegistrar](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4jRegistrar)
 - [EnableRetry](io-microsphere-resilience4j-spring-retry-annotation-EnableRetry)
 - [EnableRetryRegistrar](io-microsphere-resilience4j-spring-retry-annotation-EnableRetryRegistrar)

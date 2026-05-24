@@ -84,7 +84,7 @@ Welcome to the **Microsphere Resilience4j** wiki! This documentation is auto-gen
 
 **`io.microsphere.resilience4j.spring.common.annotation`**
 
-- 🏷️ [EnableResilience4jExtension](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4jExtension) - Annotation - Since 1.0.0
+- 🏷️ [EnableResilience4j](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4j) - Annotation - Since 1.0.0
 - 📦 [EnableResilience4jRegistrar](io-microsphere-resilience4j-spring-common-annotation-EnableResilience4jRegistrar) - Class - Since 1.0.0
 
 **`io.microsphere.resilience4j.spring.common.event`**

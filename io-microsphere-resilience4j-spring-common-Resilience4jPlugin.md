@@ -55,7 +55,7 @@ import io.microsphere.resilience4j.spring.common.Resilience4jPlugin;
 
 ## See Also
 
-- `EnableResilience4jExtension`
+- `EnableResilience4j`
 
 ---
 
