@@ -4,7 +4,7 @@ Welcome to the **Microsphere Resilience4j** wiki! This documentation is auto-gen
 
 ## Project Information
 
-- **Current Version:** `0.2.2-SNAPSHOT`
+- **Current Version:** `0.2.3-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-resilience4j](https://github.com/microsphere-projects/microsphere-resilience4j)

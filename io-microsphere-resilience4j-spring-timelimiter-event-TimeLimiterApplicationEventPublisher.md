@@ -19,7 +19,7 @@ public class TimeLimiterApplicationEventPublisher extends Resilience4jEventAppli
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.2-SNAPSHOT`
+- **Current Project Version:** `0.2.3-SNAPSHOT`
 
 ## Version Compatibility
 
