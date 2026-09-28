@@ -19,7 +19,7 @@ public class BulkheadApplicationEventPublisher extends Resilience4jEventApplicat
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.3-SNAPSHOT`
+- **Current Project Version:** `0.2.5-SNAPSHOT`
 
 ## Version Compatibility
 

@@ -19,7 +19,7 @@ public class TimeLimiterEventConsumerBeanRegistrar extends Resilience4jEventCons
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.3-SNAPSHOT`
+- **Current Project Version:** `0.2.5-SNAPSHOT`
 
 ## Version Compatibility
 
